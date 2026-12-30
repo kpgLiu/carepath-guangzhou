@@ -1,0 +1,22 @@
+.template-steps {
+  display: grid;
+  gap: .7rem;
+  max-width: 45rem;
+  padding-inline-start: 1.6rem;
+}
+
+.template-steps li {
+  padding-inline-start: .15rem;
+  overflow-wrap: anywhere;
+}
+
+.template-steps small {
+  display: block;
+  margin-top: .2rem;
+  color: var(--muted);
+}
+
+.template-steps p {
+  margin: .25rem 0 0;
+  white-space: pre-wrap;
+}

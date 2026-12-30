@@ -1,0 +1,34 @@
+.env
+.env.*
+!.env.example
+.local/
+# Local credentials, private keys and browser/network captures
+.envrc
+.netrc
+.pgpass
+credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.har
+*.log
+# Database exports and private recovery copies of Git history
+*.dump
+*.sql.gz
+*.sql.zst
+*.pgbackup
+*.bundle
+/backups/
+.github/modernize/.runtime/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+node_modules/
+dist/
+.umi/
+.umi-production/
+.DS_Store
+coverage/

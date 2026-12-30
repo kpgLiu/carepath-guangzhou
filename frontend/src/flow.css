@@ -1,0 +1,52 @@
+.flow-steps {
+  display: grid;
+  gap: .65rem;
+  padding-inline-start: 1.65rem;
+  margin: 0;
+}
+
+.flow-step {
+  min-width: 0;
+  padding: .5rem .65rem;
+  border: 1px solid #dce7e3;
+  border-radius: .6rem;
+}
+
+.flow-step > p {
+  margin-top: .3rem;
+}
+
+.flow-step strong {
+  overflow-wrap: anywhere;
+}
+
+.flow-status[data-flow-status="pending"] {
+  color: #624d2d;
+  background: #f3eee4;
+}
+
+.flow-status[data-flow-status="skipped"] {
+  color: #455956;
+  background: #edf1f0;
+}
+
+.flow-editor,
+.flow-fields {
+  display: grid;
+  gap: .75rem;
+  min-width: 0;
+}
+
+.flow-fields {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.flow-reorder {
+  align-self: end;
+}
+
+@media (max-width: 45rem) {
+  .flow-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

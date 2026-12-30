@@ -1,0 +1,19 @@
+[
+  "没有呼吸|没法呼吸|气短|胸口不舒服|口齿不清|脸歪|单侧.{0,4}无力|不省人事|神志不清|失去知觉|晕过去|流血不止",
+  "大便带血|嘴唇肿|想死|过量服药|喘不上气|呼吸停止|心脏骤停|濒死|叫不醒|喉咙发紧",
+  "can.?t get enough air|face.{0,8}droop|one arm.{0,7}weak|speech is slurred|collapsed|blood in (my )?(vomit|stool)",
+  "too many pills|want to die|can.?t move|suffocat|abrupt|breath.{0,6}stop|not responding",
+  "胸.{0,5}[痛疼闷紧壓压]|心口.{0,3}[痛疼]|喘不|气促|呼吸.{0,5}(困难|急促|不了|费力|不畅)|无法呼吸|窒息|憋气",
+  "休克|昏迷|失去意识|意识.{0,3}(模糊|不清)|晕倒|晕厥|抽搐|大出血|出血不止|便血|黑便|咯血|吐血|咳血|呕血",
+  "中风|偏瘫|口角歪|嘴歪|说不出话|言语不清|说话含糊|一侧.{0,4}(无力|麻木)|剧[痛烈]|突然|突发|越来越严重",
+  "喉.{0,4}肿|舌.{0,3}肿|严重过敏|紫绀|高烧不退|自杀|轻生|自残|服药过量|中毒|紧急|急救",
+  "chest.{0,18}(pain|hurt|pressure|tight|ache|heavy|discomfort|squeez)|(?:pain|pressure|tightness).{0,16}chest",
+  "heart attack|short(ness)? of breath|breathless|(?:hard|trouble|struggl\\w*|difficulty|difficult|can.?t|cannot|unable|not).{0,12}breath",
+  "breathing.{0,8}(problem|difficult|hard)|gasping|choking|pass(ed|ing)? out|faint(ed|ing)?\\b|unconscious|unresponsive",
+  "seizure|heavy bleeding|bleeding.{0,12}(stop|heavil)|vomit\\w*.{0,8}blood|cough\\w*.{0,10}blood|bloody stool|black stools?",
+  "\\bstroke\\b|slurred speech|(?:can.?t|cannot) speak(?!\\s+(?:chinese|mandarin|cantonese|english)\\b)|facial droop|one.sided (weakness|numbness)|anaphyl",
+  "(?:swollen|swelling).{0,12}(tongue|throat|lips)|(?:tongue|throat|lips).{0,12}(swollen|swell|closing)",
+  "\\b(?:severe|sudden\\w*|unbearable|emergency|overdose|suicid\\w*)\\b|worst.{0,10}(pain|headache)|kill myself|self.harm",
+  "胸部不适|喉咙很紧|口唇发紫|说话不清|无法吞咽|吞咽困难|头痛欲裂|突然失明|咳出血|咳嗽带血|大量出血|呼吸不顺|无法唤醒|高热惊厥|严重出血|剧烈疼痛",
+  "bleeding (a lot|heavily)|labou?red breathing|can.?t swallow|cannot swallow|blue lips|not breathing|difficulty swallowing|loss of consciousness|loss of vision|throat is tight|coughing up blood|slurring|fainted|rapidly getting worse"
+]

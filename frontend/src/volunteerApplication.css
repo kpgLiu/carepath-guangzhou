@@ -1,0 +1,36 @@
+.volunteer-intro,
+.volunteer-pledge,
+.volunteer-pause {
+  padding: 1rem 1.2rem;
+  border-radius: .85rem;
+  background: #eaf5f1;
+  color: #164f46;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.volunteer-intro strong { font-size: 1.08rem; }
+.volunteer-intro p { margin: .45rem 0 0; }
+.volunteer-pause { background: #fff6e6; color: #634316; }
+.volunteer-pause p { margin: 0 0 .75rem; }
+.volunteer-pledge { align-items: flex-start; }
+.volunteer-pledge input { margin-top: .25rem; }
+
+.volunteer-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12.5rem), 1fr));
+  gap: .45rem;
+}
+
+.volunteer-options .check {
+  min-width: 0;
+  border: 1px solid #d5e5de;
+  border-radius: .65rem;
+  padding: .35rem .65rem;
+  cursor: pointer;
+}
+
+.volunteer-options .check:has(:checked) {
+  background: #ebf6f2;
+  border-color: #498776;
+}

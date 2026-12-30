@@ -1,0 +1,56 @@
+.hold-mic {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  color: #fff;
+  background: #087e69;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.hold-mic svg { pointer-events: none; }
+.hold-mic:disabled { opacity: .5; }
+.hold-mic[data-recording=true] { background: #076451; box-shadow: 0 0 0 5px #087e692a; }
+.hold-mic[data-discard=true] { background: #a33727; box-shadow: 0 0 0 5px #a3372725; }
+
+.hold-panel {
+  position: absolute;
+  z-index: 5;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  max-height: 50vh;
+  max-height: 50dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: .9rem;
+  color: #254b44;
+  border: 1px solid #c7e1d9;
+  border-radius: 1rem;
+  background: white;
+  box-shadow: 0 5px 22px #19453a1f;
+  font-size: .94rem;
+  overflow-wrap: anywhere;
+}
+.hold-panel, .hold-panel .talk-consent {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .6rem;
+}
+.hold-panel .talk-consent { padding: 0; background: transparent; color: inherit; font-size: inherit; }
+.hold-panel .talk-controls { display: flex; flex-wrap: wrap; gap: .5rem; }
+.hold-panel .talk-controls button { flex: 1; }
+.hold-panel .button { min-width: 0; width: 100%; white-space: normal; line-height: 1.35; }
+.hold-panel .primary { background: #087e69; }
+.hold-panel audio { width: 100%; min-width: 0; }
+.hold-panel summary { cursor: pointer; min-height: 44px; padding-block: .6rem; text-decoration: underline; }
+.hold-panel details p { margin-bottom: .6rem; }
+.hold-status { text-align: center; color: #075950; font-weight: 650; }
+.hold-status[data-discard=true] { color: #a33727; }

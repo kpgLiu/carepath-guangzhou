@@ -1,0 +1,1 @@
+"""International Medical Care API."""
